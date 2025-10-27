@@ -1,25 +1,20 @@
 {
-  "name": "@devlikeapro/n8n-nodes-petstore",
+  "name": "@PowerDoc365-Org/n8n-nodes-kimai",
   "version": "1.0.0",
-  "description": "n8n node to connect with Petstore",
+  "description": "n8n node to connect with Kimai",
   "keywords": [
     "n8n-community-node-package"
   ],
   "license": "MIT",
   "homepage": "",
   "author": {
-    "name": "Devlikapro",
-    "email": "admin@devlike.pro"
+    "name": "PowerDoc365-Org",
+    "email": "info@powerdoc365.com"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/devlikeapro/n8n-nodes-petstore.git"
+    "url": "https://github.com/PowerDoc365-Org/n8n-nodes-kimai.git"
   },
-  "engines": {
-    "node": ">=18.10",
-    "pnpm": ">=9.1"
-  },
-  "packageManager": "pnpm@9.1.4",
   "main": "index.js",
   "scripts": {
     "build": "tsc && gulp build:icons",
@@ -34,9 +29,11 @@
   ],
   "n8n": {
     "n8nNodesApiVersion": 1,
-    "credentials": [],
+    "credentials": [
+      "dist/credentials/Kimai/Kimai.credentials.js"
+    ],
     "nodes": [
-      "dist/nodes/Petstore/Petstore.node.js"
+      "dist/nodes/Kimai/Kimai.node.js"
     ]
   },
   "devDependencies": {

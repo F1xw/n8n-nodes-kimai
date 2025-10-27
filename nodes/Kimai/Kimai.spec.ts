@@ -1,6 +1,6 @@
-import {Petstore} from "./Petstore.node";
+import {Kimai} from "./Kimai.node";
 
 test("smoke", () => {
-    const node = new Petstore()
+    const node = new Kimai()
     expect(node.description.properties).toBeDefined()
 })
